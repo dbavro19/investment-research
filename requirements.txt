@@ -1,0 +1,36 @@
+# Core framework
+strands
+strands-tools
+
+# Web framework
+gradio
+
+# AWS services
+boto3
+botocore
+
+# Data processing
+pandas
+numpy
+
+# Visualization
+plotly
+matplotlib
+
+# Web requests
+requests
+
+# Environment management
+python-dotenv
+
+# Content extraction
+trafilatura
+pdfplumber
+
+# OpenTelemetry (observability)
+opentelemetry-api
+opentelemetry-sdk
+opentelemetry-exporter-otlp
+
+# Bedrock AgentCore
+bedrock-agentcore
